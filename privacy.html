@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy · Pi Photo Sync</title>
+  <meta name="description" content="How Pi Photo Sync handles Google user data.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="name" href="./">Pi Photo Sync</a>
+    <nav>
+      <a href="./">Home</a>
+      <a href="privacy.html" aria-current="page">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective November 30, 2026</p>
+
+    <p>Pi Photo Sync ("the app") is a personal tool that keeps a photo folder on its owner's
+      home server in sync with a folder in the owner's Google Drive. It is run by the GitHub
+      user <a href="https://github.com/vicmiletsky">vicmiletsky</a> for their own use and is
+      not offered to anyone else. This policy explains what the app does with Google user
+      data.</p>
+
+    <h2>Data the app accesses</h2>
+    <ul>
+      <li><strong>Google Drive files and folders</strong> in the one folder the app is set up
+        to sync: their names, contents, sizes, modification times and checksums.</li>
+      <li><strong>Sign-in tokens</strong> that Google issues when the owner allows the app to
+        use their Drive. The app never sees the owner's Google password.</li>
+    </ul>
+    <p>The app does not access email, contacts, calendars, location, or any other Google
+      data, and does not collect any other personal information.</p>
+
+    <h2>How the data is used</h2>
+    <p>Only to keep the Drive folder and the home-server folder identical: copying new and
+      changed files in both directions, and deleting or renaming files that were deleted or
+      renamed on the other side. The data is not used for any other purpose, including
+      advertising, analytics, profiling, or developing, improving or training AI or
+      machine-learning models.</p>
+
+    <h2>Where the data is stored</h2>
+    <ul>
+      <li>Synced files are stored on the owner's own home server and in the owner's own
+        Google Drive.</li>
+      <li>Sign-in tokens are stored in a configuration file on the home server that only its
+        administrator can read.</li>
+      <li>The app has no servers of its own. Data travels only between the home server and
+        Google's APIs, encrypted in transit with HTTPS.</li>
+    </ul>
+
+    <h2>Sharing</h2>
+    <p>Google user data is not sold, rented, shared with, or transferred to any third party.
+      No people other than the owner have access to it.</p>
+
+    <div class="card">
+      <p><strong>Pi Photo Sync's use and transfer to any other app of information received
+        from Google APIs will adhere to the
+        <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API
+        Services User Data Policy</a>, including the Limited Use requirements.</strong></p>
+    </div>
+
+    <h2>Retention and deletion</h2>
+    <p>Data is kept only while the sync is in use. To stop the app's access at any time:</p>
+    <ul>
+      <li>remove it on your Google Account's
+        <a href="https://myaccount.google.com/connections">third-party connections</a> page,
+        which immediately invalidates its sign-in tokens; and</li>
+      <li>delete the app's configuration file from the home server.</li>
+    </ul>
+    <p>Files already synced remain wherever their owner keeps them and can be deleted by the
+      owner at any time.</p>
+
+    <h2>This website</h2>
+    <p>This website sets no cookies and uses no analytics. It is hosted on GitHub Pages, and
+      GitHub may log technical information such as visitors' IP addresses; see the
+      <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub
+      General Privacy Statement</a>.</p>
+
+    <h2>Children</h2>
+    <p>The app is not directed at children under 13.</p>
+
+    <h2>Changes</h2>
+    <p>Any changes to this policy will be posted on this page with a new effective date.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about this policy:
+      <a href="https://github.com/vicmiletsky/rclone-website/issues">open an issue on
+      GitHub</a>.</p>
+  </main>
+
+  <footer>
+    <a href="./">Home</a> · <a href="terms.html">Terms of Service</a>
+  </footer>
+</body>
+</html>
