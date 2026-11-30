@@ -89,3 +89,11 @@ footer {
   color: var(--muted);
   font-size: 0.9rem;
 }
+
+header .name {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+header .name img { border-radius: 8px; }
